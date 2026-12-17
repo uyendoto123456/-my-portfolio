@@ -36,8 +36,8 @@ document
 // ===================================
 
 // 1. Thông tin kết nối Supabase
-const SUPABASE_URL = https://fgjuajsdvigixmvepwip.supabase.co;
-const SUPABASE_KEY = 'sb_publishable_cEOh0n5-1pmGG7-8Vo5t2A_FwztEdUg';
+const SUPABASE_URL = " https://fgjuajsdvigixmvepwip.supabase.co";
+const SUPABASE_KEY = "sb_publishable_cEOh0n5-1pmGG7-8Vo5t2A_FwztEdUg";
 
 // 2. Khởi tạo kết nối
 const supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
