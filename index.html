@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="vi">
   <head>
     <meta charset="UTF-8" />
@@ -16,6 +16,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
     <script src="script.js" defer></script>
   </head>
   <body>
@@ -205,6 +206,59 @@
               <span>↗</span>
             </div>
           </article>
+        </div>
+      </section>
+
+      <!-- COMMENT SECTION -->
+      <section class="comments-section section" id="comments">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">04 / FEEDBACK</p>
+            <h2>Chia sẻ <span class="accent">nhận xét.</span></h2>
+            <p>Để lại cảm nhận của bạn về portfolio này.</p>
+          </div>
+
+          <!-- Form gửi bình luận -->
+          <form id="comment-form" class="comment-form">
+            <div class="form-group">
+              <label for="comment-name">Họ và tên</label>
+              <input
+                type="text"
+                id="comment-name"
+                placeholder="Nhập họ và tên..."
+                maxlength="50"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="comment-content"> Nội dung nhận xét </label>
+              <textarea
+                id="comment-content"
+                placeholder="Viết nhận xét của bạn..."
+                maxlength="1000"
+                required
+              ></textarea>
+            </div>
+
+            <button
+              type="submit"
+              class="button button-primary"
+              id="comment-submit"
+            >
+              Gửi nhận xét ↗
+            </button>
+
+            <p id="comment-message" aria-live="polite"></p>
+          </form>
+
+          <!-- Danh sách bình luận -->
+          <div class="comment-list-wrapper">
+            <h3>Nhận xét gần đây</h3>
+            <div id="comment-list" aria-live="polite">
+              <p>Đang tải nhận xét...</p>
+            </div>
+          </div>
         </div>
       </section>
 
